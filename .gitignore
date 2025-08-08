@@ -1,0 +1,12 @@
+# Ignore data and temporary files
+data/
+__pycache__/
+*.ipynb_checkpoints
+
+# Ignore output files
+*.csv
+*.xlsx
+*.png
+*.pdf
+*.pbix
+*.DS_Store
